@@ -3,7 +3,7 @@
     "id": 754072,
     "name": "Fosionz League",
     "season": "2026/27",
-    "lastUpdated": "2026-12-22T03:37:54.630Z"
+    "lastUpdated": "2026-12-22T10:46:16.157Z"
   },
   "events": [
     {
@@ -189,19 +189,9 @@
       "manager": "i Lupi"
     },
     {
-      "entry": 3623791,
-      "team": "Metropolitan United",
-      "manager": "Shiba Inu"
-    },
-    {
       "entry": 3204276,
       "team": "La Fee Verte FC",
       "manager": "Akid Abdussalam"
-    },
-    {
-      "entry": 46579,
-      "team": "Summarecon City",
-      "manager": "babar bener"
     },
     {
       "entry": 83181,
@@ -209,19 +199,29 @@
       "manager": "Hassan Musthafa"
     },
     {
+      "entry": 3623791,
+      "team": "Metropolitan United",
+      "manager": "Shiba Inu"
+    },
+    {
+      "entry": 46579,
+      "team": "Summarecon City",
+      "manager": "babar bener"
+    },
+    {
       "entry": 3257881,
       "team": "Title Rice",
       "manager": "Shidiq Muhammad"
     },
     {
-      "entry": 4656762,
-      "team": "MAMPRANK FC",
-      "manager": "Zaidan Izzatulhaq Aljundi"
-    },
-    {
       "entry": 3623867,
       "team": "Jimboy",
       "manager": "Multazim Alhaq"
+    },
+    {
+      "entry": 4656762,
+      "team": "MAMPRANK FC",
+      "manager": "Zaidan Izzatulhaq Aljundi"
     },
     {
       "entry": 2463125,
@@ -304,7 +304,7 @@
       "13": 63,
       "14": 44,
       "15": 71,
-      "16": 88
+      "16": 106
     },
     "85270": {
       "1": 61,
@@ -394,7 +394,7 @@
       "13": 45,
       "14": 52,
       "15": 59,
-      "16": 47
+      "16": 49
     },
     "2463125": {
       "1": 41,
@@ -412,7 +412,7 @@
       "13": 56,
       "14": 39,
       "15": 71,
-      "16": 70
+      "16": 73
     },
     "3204276": {
       "1": 51,
@@ -430,7 +430,7 @@
       "13": 85,
       "14": 46,
       "15": 51,
-      "16": 110
+      "16": 121
     },
     "3257881": {
       "1": 63,
@@ -466,7 +466,7 @@
       "13": 50,
       "14": 43,
       "15": 59,
-      "16": 84
+      "16": 92
     },
     "3623791": {
       "1": 44,
@@ -502,7 +502,7 @@
       "13": 54,
       "14": 51,
       "15": 84,
-      "16": 81
+      "16": 86
     },
     "3625306": {
       "1": 51,
@@ -520,7 +520,7 @@
       "13": 39,
       "14": 42,
       "15": 62,
-      "16": 89
+      "16": 96
     },
     "3631190": {
       "1": 27,
@@ -592,7 +592,7 @@
       "13": 40,
       "14": 45,
       "15": 55,
-      "16": 68
+      "16": 69
     }
   }
 }
